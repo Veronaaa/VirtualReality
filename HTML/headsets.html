@@ -1,0 +1,548 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Headsets | VYRA VR</title>
+
+  <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../CSS/headsets.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <button class="menu-icon" id="menuButton">☰</button>
+
+            <a href="../index.html" class="logo">
+                <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="../img/LogoLight.png" class="light-logo" alt="VYRA VR">
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="../index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="#">Discover ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="headsets.html">VR Headsets</a></li>
+                        <li><a href="movies.html">VR Movies</a></li>
+                        <li><a href="games.html">VR Games</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="faq.html">FAQ</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-right">
+                <a href="Login.html" class="login-btn">Log In</a>
+                <button id="themeButton">☀︎</button>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="headsets-hero">
+
+            <div class="hero-content">
+
+                <p class="section-label">VYRA VR COLLECTION</p>
+
+                <h1>FIND YOUR NEXT REALITY</h1>
+
+                <p>
+                    Discover the world of virtual reality.
+                    Find the headset that matches your imagination.
+                </p>
+
+                <a href="#headset-collection" class="hero-button">
+                    Explore Headsets
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERACTIVE FEATURES -->
+
+        <section class="interactive-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">CREATE YOUR EXPERIENCE</p>
+
+                <h2>Make VR Your Own</h2>
+
+                <p>Explore our interactive tools before choosing your headset.</p>
+
+            </div>
+
+
+            <div class="interactive-grid">
+
+                <!-- BUILD YOUR OWN VR -->
+
+                <article class="interactive-card">
+
+                    <div class="feature-icon">✦</div>
+
+                    <h3>Build Your Own VR</h3>
+
+                    <p>Choose your headset and accessories to create your own setup.</p>
+
+
+                    <div class="builder-form">
+
+                        <label for="builderHeadset">Choose your headset</label>
+
+                        <select id="builderHeadset">
+                            <option value="Meta Quest 3" data-price="549">Meta Quest 3 - €549</option>
+                            <option value="Meta Quest 3S" data-price="329">Meta Quest 3S - €329</option>
+                            <option value="PlayStation VR2" data-price="599">PlayStation VR2 - €599</option>
+                        </select>
+
+
+                        <label for="builderColor">Choose a color</label>
+
+                        <select id="builderColor">
+                            <option>White</option>
+                            <option>Black</option>
+                            <option>Grey</option>
+                        </select>
+
+
+                        <p class="builder-label">Add accessories</p>
+
+
+                        <label class="accessory-option">
+                            <input type="checkbox" class="accessory" value="35">
+                            Carrying case (+€35)
+                        </label>
+
+                        <label class="accessory-option">
+                            <input type="checkbox" class="accessory" value="25">
+                            Headset stand (+€25)
+                        </label>
+
+                        <label class="accessory-option">
+                            <input type="checkbox" class="accessory" value="20">
+                            Protective cover (+€20)
+                        </label>
+
+                    </div>
+
+
+                    <div class="setup-summary">
+
+                        <p>Your VR setup</p>
+
+                        <h4 id="setupName">Meta Quest 3</h4>
+
+                        <p id="setupColor">Color: White</p>
+
+                        <h3 id="setupPrice">€549</h3>
+
+                    </div>
+
+
+                    <button type="button" class="feature-button" id="updateSetup">
+                        Update My Setup
+                    </button>
+
+                </article>
+
+
+                <!-- FIND YOUR PERFECT VR -->
+
+                <article class="interactive-card">
+
+                    <div class="feature-icon">⌕</div>
+
+                    <h3>Find Your Perfect VR</h3>
+
+                    <p>Answer three quick questions to discover which headset suits you.</p>
+
+
+                    <div class="quiz-form">
+
+                        <label for="budget">What is your budget?</label>
+
+                        <select id="budget">
+                            <option value="">Select your budget</option>
+                            <option value="350">Under €350</option>
+                            <option value="550">€350 - €550</option>
+                            <option value="700">€550 - €700</option>
+                        </select>
+
+
+                        <label for="device">What device do you use?</label>
+
+                        <select id="device">
+                            <option value="">Select your device</option>
+                            <option value="standalone">No extra device</option>
+                            <option value="pc">Gaming PC</option>
+                            <option value="playstation">PlayStation 5</option>
+                        </select>
+
+
+                        <label for="interest">What interests you most?</label>
+
+                        <select id="interest">
+                            <option value="">Choose your interest</option>
+                            <option value="gaming">Gaming</option>
+                            <option value="movies">Movies and entertainment</option>
+                            <option value="exploring">Exploring virtual worlds</option>
+                        </select>
+
+                    </div>
+
+
+                    <button type="button" class="feature-button" id="findHeadset">
+                        Find My Headset
+                    </button>
+
+
+                    <div class="recommendation" id="recommendation">
+                        <p>Your recommendation will appear here.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HEADSET COLLECTION -->
+
+        <section class="collection-section" id="headset-collection">
+
+            <div class="section-heading">
+
+                <p class="section-label">EXPLORE OUR COLLECTION</p>
+
+                <h2>Choose Your VR Headset</h2>
+
+                <p>Find the technology that takes you beyond reality.</p>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+
+            
+<!-- SEARCH AND FILTERS -->
+
+<div class="filter-container">
+
+    <input type="text" id="searchInput"
+        placeholder="Search for a headset...">
+
+    <button type="button" id="filterToggle" class="filter-toggle">
+        <span>☷ Filters & Sorting</span>
+        <span id="filterArrow">⌄</span>
+    </button>
+
+    <div class="filter-panel" id="filterPanel">
+
+        <div class="filter-grid">
+
+            <div class="filter-group">
+                <label for="sortFilter">Sort by</label>
+                <select id="sortFilter">
+                    <option value="default">Default</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="brandFilter">Brand</label>
+                <select id="brandFilter">
+                    <option value="all">All Brands</option>
+                    <option value="Meta">Meta</option>
+                    <option value="Sony">Sony</option>
+                    <option value="HTC">HTC</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="typeFilter">Headset Type</label>
+                <select id="typeFilter">
+                    <option value="all">All Types</option>
+                    <option value="Standalone">Standalone</option>
+                    <option value="Console">Console VR</option>
+                    <option value="PC">PC VR</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="availabilityFilter">Availability</label>
+                <select id="availabilityFilter">
+                    <option value="all">All Products</option>
+                    <option value="in">In Stock</option>
+                    <option value="out">Out of Stock</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="saleFilter">Offers</label>
+                <select id="saleFilter">
+                    <option value="all">All Offers</option>
+                    <option value="sale">On Sale</option>
+                    <option value="regular">Regular Price</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="maxPrice">Maximum Price (€)</label>
+                <input type="number" id="maxPrice"
+                    placeholder="Enter maximum price" min="0">
+            </div>
+
+        </div>
+
+        <div class="filter-buttons">
+
+            <button type="button" id="applyFilters">
+                Apply Filters
+            </button>
+
+            <button type="button" id="clearFilters">
+                Clear Filters
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<p class="product-count" id="productCount"></p>
+
+
+            <!-- PRODUCTS -->
+
+            <div class="product-grid" id="productGrid">
+
+
+                <!-- META QUEST 3 -->
+
+                <article class="product-card"
+                    data-name="Meta Quest 3"
+                    data-brand="Meta"
+                    data-type="Standalone"
+                    data-price="549"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <span class="product-badge">POPULAR</span>
+
+                    <img src="../img/quest3.jpg" alt="Meta Quest 3 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">META</p>
+
+                        <h3>Meta Quest 3</h3>
+
+                        <p>Standalone VR Headset</p>
+
+                        <div class="product-price">€549</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- META QUEST 3S -->
+
+                <article class="product-card"
+                    data-name="Meta Quest 3S"
+                    data-brand="Meta"
+                    data-type="Standalone"
+                    data-price="299"
+                    data-sale="true"
+                    data-stock="in">
+
+                    <span class="product-badge sale-badge">SALE -9%</span>
+
+                    <img src="../img/quest3s.jpg" alt="Meta Quest 3S headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">META</p>
+
+                        <h3>Meta Quest 3S</h3>
+
+                        <p>Standalone VR Headset</p>
+
+                        <div class="product-price">
+                            <span class="old-price">€329</span> €299
+                        </div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PLAYSTATION VR2 -->
+
+                <article class="product-card"
+                    data-name="PlayStation VR2"
+                    data-brand="Sony"
+                    data-type="Console"
+                    data-price="599"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <img src="../img/psvr2.jpg" alt="PlayStation VR2 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">SONY</p>
+
+                        <h3>PlayStation VR2</h3>
+
+                        <p>Console VR Headset</p>
+
+                        <div class="product-price">€599</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HTC VIVE FOCUS VISION -->
+
+                <article class="product-card"
+                    data-name="HTC Vive Focus Vision"
+                    data-brand="HTC"
+                    data-type="Standalone"
+                    data-price="999"
+                    data-sale="false"
+                    data-stock="out">
+
+                    <img src="../img/htc-vive.jpg" alt="HTC Vive Focus Vision headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">HTC</p>
+
+                        <h3>HTC Vive Focus Vision</h3>
+
+                        <p>Standalone VR Headset</p>
+
+                        <div class="product-price">€999</div>
+
+                        <span class="stock-status out-stock">Out of Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- META QUEST 2 -->
+
+                <article class="product-card"
+                    data-name="Meta Quest 2"
+                    data-brand="Meta"
+                    data-type="Standalone"
+                    data-price="249"
+                    data-sale="true"
+                    data-stock="in">
+
+                    <span class="product-badge sale-badge">SALE</span>
+
+                    <img src="../img/quest2.jpg" alt="Meta Quest 2 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">META</p>
+
+                        <h3>Meta Quest 2</h3>
+
+                        <p>Standalone VR Headset</p>
+
+                        <div class="product-price">
+                            <span class="old-price">€299</span> €249
+                        </div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HTC VIVE PRO 2 -->
+
+                <article class="product-card"
+                    data-name="HTC Vive Pro 2"
+                    data-brand="HTC"
+                    data-type="PC"
+                    data-price="799"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <img src="../img/vive-pro.jpg" alt="HTC Vive Pro 2 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">HTC</p>
+
+                        <h3>HTC Vive Pro 2</h3>
+
+                        <p>PC VR Headset</p>
+
+                        <div class="product-price">€799</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <p class="no-products" id="noProducts">
+                No headsets match your filters.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/headsets.js"></script>
+
+</body>
+</html>

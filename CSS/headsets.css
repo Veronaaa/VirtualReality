@@ -1,0 +1,660 @@
+
+/* =========================================
+   1. HEADSETS HERO SECTION
+========================================= */
+
+.headsets-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle, #292044, #100e24 60%, #0b091b);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.section-label {
+    color: #a970ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.headsets-hero h1 {
+    color: white;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.headsets-hero p {
+    color: #c5c0d8;
+    line-height: 1.7;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    border-radius: 8px;
+    background: #a970ff;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #8750db;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   2. SECTION HEADINGS
+========================================= */
+
+.interactive-section,
+.collection-section {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: white;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.section-heading > p:last-child {
+    color: #aaa7ba;
+}
+
+
+/* =========================================
+   3. INTERACTIVE CARDS
+========================================= */
+
+.interactive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.interactive-card {
+    background: #191827;
+    border: 1px solid #292044;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.feature-icon {
+    color: #b58aff;
+    font-size: 35px;
+}
+
+.interactive-card h3 {
+    color: white;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.interactive-card > p {
+    color: #aaa7ba;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   4. BUILD YOUR OWN VR AND QUIZ
+========================================= */
+
+.builder-form,
+.quiz-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.builder-form > label,
+.quiz-form > label,
+.builder-label {
+    color: #c5c0d8;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.builder-form select,
+.quiz-form select {
+    padding: 12px;
+    background: #100e24;
+    color: white;
+    border: 1px solid #393052;
+    border-radius: 8px;
+    font-family: inherit;
+    width: 100%;
+}
+
+.accessory-option {
+    color: #aaa7ba;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.accessory-option input {
+    accent-color: #a970ff;
+}
+
+.setup-summary {
+    background: #100e24;
+    border: 1px solid #393052;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+.setup-summary p {
+    color: #aaa7ba;
+    font-size: 13px;
+}
+
+.setup-summary h4 {
+    color: white;
+    margin: 8px 0;
+}
+
+.setup-summary h3 {
+    color: #b58aff;
+    font-size: 25px;
+}
+
+.feature-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #a970ff;
+    color: white;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.feature-button:hover {
+    background: #8750db;
+    transform: translateY(-2px);
+}
+
+.recommendation {
+    background: #100e24;
+    border: 1px solid #393052;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 18px;
+    color: #c5c0d8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   5. PRODUCT SEARCH
+========================================= */
+
+.filter-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    background: transparent;
+    border: none;
+}
+
+#searchInput {
+    display: block;
+    width: 100%;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 12px 18px;
+    background: #191827;
+    color: white;
+    border: 1px solid #30264d;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+#searchInput::placeholder {
+    color: #aaa7ba;
+}
+
+#searchInput:focus {
+    border-color: #a970ff;
+}
+
+
+/* =========================================
+   6. FILTER DROPDOWN BUTTON
+========================================= */
+
+.filter-toggle {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    background: #19152f;
+    color: #c5c0d8;
+    border: 1px solid #30264d;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-toggle:hover {
+    border-color: #a970ff;
+    color: #a970ff;
+}
+
+
+/* =========================================
+   7. FILTER DROPDOWN PANEL
+========================================= */
+
+#filterPanel {
+    display: none;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 22px;
+    background: #151421;
+    border: 1px solid #30264d;
+    border-radius: 12px;
+}
+
+/* Show panel when JavaScript adds show class */
+
+#filterPanel.show {
+    display: block;
+}
+
+
+/* Filter grid */
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    color: #c5c0d8;
+    font-size: 13px;
+}
+
+.filter-group select,
+.filter-group input {
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    box-sizing: border-box;
+    padding: 12px;
+    background: #191827;
+    color: white;
+    border: 1px solid #30264d;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+    border-color: #a970ff;
+}
+
+
+/* Apply and clear buttons */
+
+.filter-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.filter-buttons button {
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#applyFilters {
+    background: #a970ff;
+    color: white;
+    border: none;
+}
+
+#applyFilters:hover {
+    background: #8e51e8;
+}
+
+#clearFilters {
+    background: transparent;
+    color: #c5c0d8;
+    border: 1px solid #30264d;
+}
+
+#clearFilters:hover {
+    border-color: #a970ff;
+    color: #a970ff;
+}
+
+.product-count {
+    color: #aaa7ba;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   8. PRODUCT CARDS
+========================================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    position: relative;
+    background: #191827;
+    border: 1px solid #292044;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #a970ff;
+    box-shadow: 0 8px 25px rgba(169, 112, 255, 0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 20px;
+    background: #151421;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-brand {
+    color: #b58aff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    color: white;
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.product-info > p:not(.product-brand) {
+    color: #aaa7ba;
+    font-size: 13px;
+}
+
+.product-price {
+    color: #b58aff;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.old-price {
+    color: #888397;
+    text-decoration: line-through;
+    font-size: 14px;
+    margin-right: 6px;
+    font-weight: normal;
+}
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 1;
+    background: #7040c5;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+.sale-badge {
+    background: #b34b82;
+}
+
+.stock-status {
+    color: #75d69b;
+    font-size: 12px;
+}
+
+.out-stock {
+    color: #ef8989;
+}
+
+.no-products {
+    display: none;
+    color: #aaa7ba;
+    text-align: center;
+    padding: 35px;
+}
+
+
+/* =========================================
+   9. LIGHT MODE
+========================================= */
+
+/* Hero */
+
+body.light .headsets-hero {
+    background: radial-gradient(circle, #e5d5ff, #f5f2fc 65%);
+}
+
+body.light .headsets-hero h1,
+body.light .section-heading h2 {
+    color: #211638;
+}
+
+body.light .headsets-hero p,
+body.light .section-heading > p:last-child {
+    color: #625b70;
+}
+
+/* Interactive and product cards */
+
+body.light .interactive-card,
+body.light .product-card {
+    background: #ffffff;
+    border-color: #ded3ef;
+}
+
+body.light .interactive-card h3,
+body.light .product-info h3,
+body.light .setup-summary h4 {
+    color: #211638;
+}
+
+body.light .interactive-card > p,
+body.light .builder-form > label,
+body.light .quiz-form > label,
+body.light .builder-label,
+body.light .accessory-option,
+body.light .product-info > p:not(.product-brand) {
+    color: #625b70;
+}
+
+/* Forms */
+
+body.light .builder-form select,
+body.light .quiz-form select,
+body.light .setup-summary,
+body.light .recommendation {
+    background: #f7f5fb;
+    color: #211638;
+    border-color: #ded3ef;
+}
+
+/* Product images */
+
+body.light .product-card img {
+    background: #f7f5fb;
+}
+
+/* Search and filters */
+
+body.light #searchInput,
+body.light .filter-group select,
+body.light .filter-group input {
+    background: #f5f2fa;
+    color: #30264d;
+    border-color: #ded6ed;
+}
+
+body.light .filter-toggle,
+body.light #filterPanel {
+    background: #ffffff;
+    border-color: #ded6ed;
+    color: #30264d;
+}
+
+body.light .filter-group label {
+    color: #30264d;
+}
+
+body.light #clearFilters {
+    color: #30264d;
+    border-color: #ded6ed;
+}
+
+/* Product count */
+
+body.light .product-count,
+body.light .no-products {
+    color: #625b70;
+}
+
+
+/* =========================================
+   10. RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interactive-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interactive-section,
+    .collection-section {
+        padding: 55px 5%;
+    }
+
+}
+
+/* Smaller tablets */
+
+@media (max-width: 768px) {
+
+    .filter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-buttons {
+        flex-direction: column;
+    }
+
+    .filter-buttons button {
+        width: 100%;
+    }
+
+}
+
+/* Mobile phones */
+
+@media (max-width: 600px) {
+
+    .headsets-hero h1 {
+        font-size: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interactive-card {
+        padding: 22px;
+    }
+
+}
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+
+    .filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #filterPanel {
+        padding: 15px;
+    }
+
+    .filter-buttons {
+        flex-direction: column;
+    }
+
+}
