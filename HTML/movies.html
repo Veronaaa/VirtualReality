@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRA VR | Movies</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../CSS/movies.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../img/LogoDark.png" alt="VYRA VR Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="#">Discover</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="headsets.html">VR Headsets</a></li>
+                        <li><a href="movies.html">VR Movies</a></li>
+                        <li><a href="games.html">VR Games</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="Login.html" class="login-btn">Login</a>
+                <button id="themeButton" class="theme-button">☀</button>
+                <button id="menuButton" class="menu-button">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="movies-hero">
+            <div class="movies-hero-content">
+                <span class="movies-label">VYRA VR CINEMA</span>
+
+                <h1>Explore Movies Beyond Reality</h1>
+
+                <p>
+                    Discover a new way to watch movies.
+                    Enter incredible worlds and experience stories
+                    from a completely different perspective.
+                </p>
+
+                <a href="#movieCollection" class="movies-main-button">
+                    Explore Collection
+                </a>
+            </div>
+        </section>
+
+        <!-- DISCOVER DEMO SECTION -->
+        <section class="discover-preview">
+            <div class="discover-preview-text">
+                <span class="movies-label">YOUR NEXT EXPERIENCE</span>
+
+                <h2>Don't Just Watch. Explore.</h2>
+
+                <p>
+                    Step inside different virtual environments and
+                    discover what it feels like to explore a world
+                    in 360 degrees.
+                </p>
+
+                <a href="discover-movies.html" class="discover-button">
+                    Discover VR Movies
+                    <span>→</span>
+                </a>
+            </div>
+
+            <div class="discover-preview-image">
+                <img src="../img/space-360.jpg" alt="Virtual reality space experience">
+                <div class="preview-overlay">
+                    <span>360° EXPERIENCE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOVIE COLLECTION -->
+        <section class="movie-collection" id="movieCollection">
+
+            <div class="movie-heading">
+                <span class="movies-label">CHOOSE YOUR EXPERIENCE</span>
+                <h2>VR Movie Collection</h2>
+                <p>Find your next world to explore.</p>
+            </div>
+
+            <!-- SEARCH AND FILTER -->
+            <div class="movie-filters">
+                <input
+                    type="text"
+                    id="movieSearch"
+                    placeholder="Search for a movie..."
+                >
+
+                <select id="genreFilter">
+                    <option value="all">All Genres</option>
+                    <option value="space">Space</option>
+                    <option value="ocean">Underwater</option>
+                    <option value="nature">Nature</option>
+                    <option value="adventure">Adventure</option>
+                </select>
+            </div>
+
+            <!-- MOVIE CARDS -->
+            <div class="movie-grid" id="movieGrid">
+
+                <div class="movie-card" data-title="Journey Through Space" data-genre="space">
+                    <div class="movie-image">
+                        <img src="../img/movie-space.jpg" alt="Journey Through Space">
+                        <span class="movie-category">SPACE</span>
+                    </div>
+
+                    <div class="movie-info">
+                        <h3>Journey Through Space</h3>
+                        <p>Travel through galaxies and explore the beauty of the universe.</p>
+
+                        <div class="movie-bottom">
+                            <span class="movie-price">€4.99</span>
+                            <a href="discover-movies.html?scene=space" class="movie-button">
+                                Explore
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-title="Deep Blue World" data-genre="ocean">
+                    <div class="movie-image">
+                        <img src="../img/movie-ocean.jpg" alt="Deep Blue World">
+                        <span class="movie-category">UNDERWATER</span>
+                    </div>
+
+                    <div class="movie-info">
+                        <h3>Deep Blue World</h3>
+                        <p>Dive into the ocean and discover an amazing underwater world.</p>
+
+                        <div class="movie-bottom">
+                            <span class="movie-price">€3.99</span>
+                            <a href="discover-movies.html?scene=ocean" class="movie-button">
+                                Explore
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-title="Mystery of the Forest" data-genre="nature">
+                    <div class="movie-image">
+                        <img src="../img/movie-forest.jpg" alt="Mystery of the Forest">
+                        <span class="movie-category">NATURE</span>
+                    </div>
+
+                    <div class="movie-info">
+                        <h3>Mystery of the Forest</h3>
+                        <p>Discover a magical forest full of beautiful landscapes.</p>
+
+                        <div class="movie-bottom">
+                            <span class="movie-price">€4.49</span>
+                            <a href="discover-movies.html?scene=forest" class="movie-button">
+                                Explore
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-title="Above the Clouds" data-genre="adventure">
+                    <div class="movie-image">
+                        <img src="../img/movie-mountain.jpg" alt="Above the Clouds">
+                        <span class="movie-category">ADVENTURE</span>
+                    </div>
+
+                    <div class="movie-info">
+                        <h3>Above the Clouds</h3>
+                        <p>Experience breathtaking mountain views from above the clouds.</p>
+
+                        <div class="movie-bottom">
+                            <span class="movie-price">€5.49</span>
+                            <a href="discover-movies.html?scene=mountain" class="movie-button">
+                                Explore
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="noMovies">No movies found. Try another search.</p>
+
+        </section>
+
+    </main>
+
+   <footer>
+
+        <a href="HTML/index.html" class="logo">
+            <img src="img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+            <img src="img/LogoLight.png" class="light-logo" alt="VYRA VR">
+        </a>
+
+        <p>Explore beyond reality. Experience the future.</p>
+
+        <p class="copyright">
+            © 2026 VYRA VR. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/movies.js"></script>
+
+</body>
+</html>

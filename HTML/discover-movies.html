@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRA VR | Discover Movies</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../CSS/discover-movies.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../img/LogoDark.png" alt="VYRA VR Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="#">Discover</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="headsets.html">VR Headsets</a></li>
+                        <li><a href="movies.html">VR Movies</a></li>
+                        <li><a href="games.html">VR Games</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="Login.html" class="login-btn">Login</a>
+                <button id="themeButton" class="theme-button">☀</button>
+                <button id="menuButton" class="menu-button">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PAGE INTRO -->
+        <section class="discover-hero">
+            <span class="movies-label">VYRA VR EXPERIENCE</span>
+            <h1>Enter Another World</h1>
+            <p>
+                Choose an environment, enter the scene and explore
+                your surroundings. Your next adventure starts here.
+            </p>
+        </section>
+
+        <!-- ENVIRONMENT CHOICES -->
+        <section class="environment-section">
+
+            <div class="environment-heading">
+                <h2>Choose Your World</h2>
+                <p>Select one of the environments below to begin exploring.</p>
+            </div>
+
+            <div class="environment-grid">
+
+                <button class="environment-card" data-scene="space">
+                    <img src="../img/movie-space.jpg" alt="Space">
+                    <span>SPACE</span>
+                    <small>Explore the universe</small>
+                </button>
+
+                <button class="environment-card" data-scene="ocean">
+                    <img src="../img/movie-ocean.jpg" alt="Underwater">
+                    <span>UNDERWATER</span>
+                    <small>Dive into the deep blue</small>
+                </button>
+
+                <button class="environment-card" data-scene="forest">
+                    <img src="../img/movie-forest.jpg" alt="Forest">
+                    <span>FOREST</span>
+                    <small>Discover nature</small>
+                </button>
+
+                <button class="environment-card" data-scene="mountain">
+                    <img src="../img/movie-mountain.jpg" alt="Mountain">
+                    <span>MOUNTAINS</span>
+                    <small>Explore above the clouds</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- INTERACTIVE VIEWER -->
+        <section class="viewer-section" id="viewerSection">
+
+            <div class="viewer-heading">
+                <span class="movies-label">360° PREVIEW</span>
+                <h2 id="viewerTitle">Your Experience Starts Here</h2>
+                <p id="viewerInstruction">
+                    Choose an environment above to start your experience.
+                </p>
+            </div>
+
+            <div class="viewer-box">
+
+                <div class="viewer-scene" id="viewerScene">
+                    <div class="viewer-welcome" id="viewerWelcome">
+                        <span>VYRA VR</span>
+                        <p>Select a world to explore</p>
+                    </div>
+                </div>
+
+                <div class="viewer-controls">
+                    <button id="resetViewButton">Reset View</button>
+                    <button id="fullscreenButton">Fullscreen</button>
+                </div>
+
+            </div>
+
+            <p class="viewer-tip">
+                <span>TIP:</span> Click and drag inside the scene to look around.
+            </p>
+
+        </section>
+
+        <!-- BACK TO MOVIES -->
+        <section class="back-to-movies">
+            <h2>Want to explore more?</h2>
+            <p>Discover all the experiences available in our movie collection.</p>
+            <a href="movies.html" class="discover-button">Back to VR Movies</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 VYRA VR. Explore Beyond Reality.</p>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/discover-movies.js"></script>
+
+</body>
+</html>
