@@ -1,14 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VR Headsets | VYRA VR</title>
-
-  <link rel="stylesheet" href="../style.css">
-<link rel="stylesheet" href="../CSS/headsets.css">
+    <title>VYRA VR | Headsets</title>
+    <!-- <link rel="stylesheet" href="/style.css"> -->
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/CSS/headsets.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
@@ -16,43 +18,33 @@
     <!-- HEADER AND NAVIGATION -->
 
     <header>
-
         <nav class="navbar">
-
-            <button class="menu-icon" id="menuButton">☰</button>
-
-            <a href="../index.html" class="logo">
-                <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
-                <img src="../img/LogoLight.png" class="light-logo" alt="VYRA VR">
+            <a href="/index.html" class="logo">
+                <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
             </a>
 
             <ul class="nav-links">
-
-                <li><a href="../index.html">Home</a></li>
-
+                <li><a href="/index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-
                 <li class="dropdown">
-                    <a href="#">Discover ▾</a>
-
+                    <a href="#" class="active">Discover ▾</a>
                     <ul class="dropdown-menu">
-                        <li><a href="headsets.html">VR Headsets</a></li>
+                        <li><a href="headsets.html" class="active">VR Headsets</a></li>
                         <li><a href="movies.html">VR Movies</a></li>
                         <li><a href="games.html">VR Games</a></li>
                     </ul>
                 </li>
-
                 <li><a href="faq.html">FAQ</a></li>
-
                 <li><a href="contact.html">Contact</a></li>
-
             </ul>
 
             <div class="nav-right">
-                <a href="Login.html" class="login-btn">Log In</a>
+                <a href="login.html" class="login-btn">Log In</a>
                 <button id="themeButton">☀︎</button>
             </div>
 
+            <button class="menu-icon" id="menuButton">☰</button>
         </nav>
 
     </header>
@@ -75,7 +67,7 @@
                     Find the headset that matches your imagination.
                 </p>
 
-                <a href="#headset-collection" class="hero-button">
+                <a href="#headset-collection" class="hero-button btn-border">
                     Explore Headsets
                 </a>
 
@@ -166,7 +158,7 @@
                     </div>
 
 
-                    <button type="button" class="feature-button" id="updateSetup">
+                    <button type="button" class="feature-button btn-border" id="updateSetup">
                         Update My Setup
                     </button>
 
@@ -218,7 +210,7 @@
                     </div>
 
 
-                    <button type="button" class="feature-button" id="findHeadset">
+                    <button type="button" class="feature-button btn-border" id="findHeadset">
                         Find My Headset
                     </button>
 
@@ -251,95 +243,90 @@
 
             <!-- SEARCH AND FILTERS -->
 
-            
-<!-- SEARCH AND FILTERS -->
+            <div class="filter-container">
 
-<div class="filter-container">
+                <input type="text" id="searchInput" placeholder="Search for a headset...">
 
-    <input type="text" id="searchInput"
-        placeholder="Search for a headset...">
+                <button type="button" id="filterToggle" class="filter-toggle">
+                    <span>☷ Filters & Sorting</span>
+                    <span id="filterArrow">⌄</span>
+                </button>
 
-    <button type="button" id="filterToggle" class="filter-toggle">
-        <span>☷ Filters & Sorting</span>
-        <span id="filterArrow">⌄</span>
-    </button>
+                <div class="filter-panel" id="filterPanel">
 
-    <div class="filter-panel" id="filterPanel">
+                    <div class="filter-grid">
 
-        <div class="filter-grid">
+                        <div class="filter-group">
+                            <label for="sortFilter">Sort by</label>
+                            <select id="sortFilter">
+                                <option value="default">Default</option>
+                                <option value="low">Price: Low to High</option>
+                                <option value="high">Price: High to Low</option>
+                            </select>
+                        </div>
 
-            <div class="filter-group">
-                <label for="sortFilter">Sort by</label>
-                <select id="sortFilter">
-                    <option value="default">Default</option>
-                    <option value="low">Price: Low to High</option>
-                    <option value="high">Price: High to Low</option>
-                </select>
+                        <div class="filter-group">
+                            <label for="brandFilter">Brand</label>
+                            <select id="brandFilter">
+                                <option value="all">All Brands</option>
+                                <option value="Meta">Meta</option>
+                                <option value="Sony">Sony</option>
+                                <option value="HTC">HTC</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="typeFilter">Headset Type</label>
+                            <select id="typeFilter">
+                                <option value="all">All Types</option>
+                                <option value="Standalone">Standalone</option>
+                                <option value="Console">Console VR</option>
+                                <option value="PC">PC VR</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="availabilityFilter">Availability</label>
+                            <select id="availabilityFilter">
+                                <option value="all">All Products</option>
+                                <option value="in">In Stock</option>
+                                <option value="out">Out of Stock</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="saleFilter">Offers</label>
+                            <select id="saleFilter">
+                                <option value="all">All Offers</option>
+                                <option value="sale">On Sale</option>
+                                <option value="regular">Regular Price</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="maxPrice">Maximum Price (€)</label>
+                            <input type="number" id="maxPrice" placeholder="Enter maximum price" min="0">
+                        </div>
+
+                    </div>
+
+                    <div class="filter-buttons">
+
+                        <button type="button" id="applyFilters">
+                            Apply Filters
+                        </button>
+
+                        <button type="button" id="clearFilters">
+                            Clear Filters
+                        </button>
+
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="filter-group">
-                <label for="brandFilter">Brand</label>
-                <select id="brandFilter">
-                    <option value="all">All Brands</option>
-                    <option value="Meta">Meta</option>
-                    <option value="Sony">Sony</option>
-                    <option value="HTC">HTC</option>
-                </select>
-            </div>
-
-            <div class="filter-group">
-                <label for="typeFilter">Headset Type</label>
-                <select id="typeFilter">
-                    <option value="all">All Types</option>
-                    <option value="Standalone">Standalone</option>
-                    <option value="Console">Console VR</option>
-                    <option value="PC">PC VR</option>
-                </select>
-            </div>
-
-            <div class="filter-group">
-                <label for="availabilityFilter">Availability</label>
-                <select id="availabilityFilter">
-                    <option value="all">All Products</option>
-                    <option value="in">In Stock</option>
-                    <option value="out">Out of Stock</option>
-                </select>
-            </div>
-
-            <div class="filter-group">
-                <label for="saleFilter">Offers</label>
-                <select id="saleFilter">
-                    <option value="all">All Offers</option>
-                    <option value="sale">On Sale</option>
-                    <option value="regular">Regular Price</option>
-                </select>
-            </div>
-
-            <div class="filter-group">
-                <label for="maxPrice">Maximum Price (€)</label>
-                <input type="number" id="maxPrice"
-                    placeholder="Enter maximum price" min="0">
-            </div>
-
-        </div>
-
-        <div class="filter-buttons">
-
-            <button type="button" id="applyFilters">
-                Apply Filters
-            </button>
-
-            <button type="button" id="clearFilters">
-                Clear Filters
-            </button>
-
-        </div>
-
-    </div>
-
-</div>
-
-<p class="product-count" id="productCount"></p>
+            <p class="product-count" id="productCount"></p>
 
 
             <!-- PRODUCTS -->
@@ -349,17 +336,12 @@
 
                 <!-- META QUEST 3 -->
 
-                <article class="product-card"
-                    data-name="Meta Quest 3"
-                    data-brand="Meta"
-                    data-type="Standalone"
-                    data-price="549"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="product-card" data-name="Meta Quest 3" data-brand="Meta" data-type="Standalone"
+                    data-price="549" data-sale="false" data-stock="in">
 
                     <span class="product-badge">POPULAR</span>
 
-                    <img src="../img/quest3.jpg" alt="Meta Quest 3 headset">
+                    <img src="/img/MetaQuest3.webp" alt="Meta Quest 3 headset">
 
                     <div class="product-info">
 
@@ -380,17 +362,12 @@
 
                 <!-- META QUEST 3S -->
 
-                <article class="product-card"
-                    data-name="Meta Quest 3S"
-                    data-brand="Meta"
-                    data-type="Standalone"
-                    data-price="299"
-                    data-sale="true"
-                    data-stock="in">
+                <article class="product-card" data-name="Meta Quest 3S" data-brand="Meta" data-type="Standalone"
+                    data-price="299" data-sale="true" data-stock="in">
 
                     <span class="product-badge sale-badge">SALE -9%</span>
 
-                    <img src="../img/quest3s.jpg" alt="Meta Quest 3S headset">
+                    <img src="../img/MetaQuest3S.jpg" alt="Meta Quest 3S headset">
 
                     <div class="product-info">
 
@@ -413,15 +390,10 @@
 
                 <!-- PLAYSTATION VR2 -->
 
-                <article class="product-card"
-                    data-name="PlayStation VR2"
-                    data-brand="Sony"
-                    data-type="Console"
-                    data-price="599"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="product-card" data-name="PlayStation VR2" data-brand="Sony" data-type="Console"
+                    data-price="599" data-sale="false" data-stock="in">
 
-                    <img src="../img/psvr2.jpg" alt="PlayStation VR2 headset">
+                    <img src="../img/PlayStationVR2.webp" alt="PlayStation VR2 headset">
 
                     <div class="product-info">
 
@@ -442,15 +414,10 @@
 
                 <!-- HTC VIVE FOCUS VISION -->
 
-                <article class="product-card"
-                    data-name="HTC Vive Focus Vision"
-                    data-brand="HTC"
-                    data-type="Standalone"
-                    data-price="999"
-                    data-sale="false"
-                    data-stock="out">
+                <article class="product-card" data-name="HTC Vive Focus Vision" data-brand="HTC" data-type="Standalone"
+                    data-price="999" data-sale="false" data-stock="out">
 
-                    <img src="../img/htc-vive.jpg" alt="HTC Vive Focus Vision headset">
+                    <img src="/img/HTCViveFocusVision.webp" alt="HTC Vive Focus Vision headset">
 
                     <div class="product-info">
 
@@ -469,30 +436,25 @@
                 </article>
 
 
-                <!-- META QUEST 2 -->
+                <!-- Apple Vision Pro -->
 
-                <article class="product-card"
-                    data-name="Meta Quest 2"
-                    data-brand="Meta"
-                    data-type="Standalone"
-                    data-price="249"
-                    data-sale="true"
-                    data-stock="in">
+                <article class="product-card" data-name="Apple Vision Pro" data-brand="Apple" data-type="Standalone"
+                    data-price="3699" data-sale="true" data-stock="in">
 
                     <span class="product-badge sale-badge">SALE</span>
 
-                    <img src="../img/quest2.jpg" alt="Meta Quest 2 headset">
+                    <img src="../img/AppleVisionPro.jpg" alt="Apple Vision Pro headset">
 
                     <div class="product-info">
 
-                        <p class="product-brand">META</p>
+                        <p class="product-brand">Apple</p>
 
-                        <h3>Meta Quest 2</h3>
+                        <h3>Apple Vision Pro</h3>
 
                         <p>Standalone VR Headset</p>
 
                         <div class="product-price">
-                            <span class="old-price">€299</span> €249
+                            <span class="old-price">€3699</span> €3333
                         </div>
 
                         <span class="stock-status">In Stock</span>
@@ -504,15 +466,12 @@
 
                 <!-- HTC VIVE PRO 2 -->
 
-                <article class="product-card"
-                    data-name="HTC Vive Pro 2"
-                    data-brand="HTC"
-                    data-type="PC"
-                    data-price="799"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="product-card" data-name="HTC Vive Pro 2" data-brand="HTC" data-type="PC"
+                    data-price="799" data-sale="false" data-stock="in">
 
-                    <img src="../img/vive-pro.jpg" alt="HTC Vive Pro 2 headset">
+                    <span class="product-badge">POPULAR</span>
+
+                    <img src="../img/HTCVivePro2.jpg" alt="HTC Vive Pro 2 headset">
 
                     <div class="product-info">
 
@@ -523,6 +482,157 @@
                         <p>PC VR Headset</p>
 
                         <div class="product-price">€799</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HTC VIVE XR Elite -->
+
+                <article class="product-card" data-name="HTC Vive XR Elite" data-brand="HTC" data-type="Standalone"
+                    data-price="1099" data-sale="false" data-stock="in">
+
+                    <span class="product-badge">POPULAR</span>
+
+                    <img src="/img/HTCViveXRElite.avif" alt="HTC Vive XR Elite headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">HTC</p>
+
+                        <h3>HTC Vive XR Elite</h3>
+
+                        <p>Standalone Mixed Reality Headset</p>
+
+                        <div class="product-price">€1099</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+                <!-- VALVE INDEX -->
+
+                <article class="product-card" data-name="Valve Index" data-brand="Valve" data-type="PC" data-price="999"
+                    data-sale="false" data-stock="in">
+
+                    <img src="../img/ValveIndex.jpg" alt="Valve Index headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">VALVE</p>
+
+                        <h3>Valve Index</h3>
+
+                        <p>PC VR Headset</p>
+
+                        <div class="product-price">€999</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PICO 4 -->
+
+                <article class="product-card" data-name="PICO 4" data-brand="PICO" data-type="Standalone"
+                    data-price="399" data-sale="false" data-stock="in">
+
+                    <span class="product-badge">POPULAR</span>
+
+                    <img src="../img/Pico4.jpg" alt="PICO 4 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">PICO</p>
+
+                        <h3>PICO 4</h3>
+
+                        <p>Standalone VR Headset</p>
+
+                        <div class="product-price">€399</div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PICO 4 ULTRA -->
+
+                <article class="product-card" data-name="PICO 4 Ultra" data-brand="PICO" data-type="Standalone"
+                    data-price="599" data-sale="true" data-stock="in">
+
+                    <span class="product-badge sale-badge">SALE -8%</span>
+
+                    <img src="../img/Pico4Ultra.jpg" alt="PICO 4 Ultra headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">PICO</p>
+
+                        <h3>PICO 4 Ultra</h3>
+
+                        <p>Mixed Reality Headset</p>
+
+                        <div class="product-price">
+                            <span class="old-price">€649</span> €599
+                        </div>
+
+                        <span class="stock-status">In Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BIGSCREEN BEYOND -->
+
+                <article class="product-card" data-name="Bigscreen Beyond" data-brand="Bigscreen" data-type="PC"
+                    data-price="1199" data-sale="false" data-stock="out">
+
+                    <img src="../img/BigscreenBeyond.webp" alt="Bigscreen Beyond headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">BIGSCREEN</p>
+
+                        <h3>Bigscreen Beyond</h3>
+
+                        <p>PC VR Headset</p>
+
+                        <div class="product-price">€1199</div>
+
+                        <span class="stock-status out-stock">Out of Stock</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HP REVERB G2 -->
+
+                <article class="product-card" data-name="HP Reverb G2" data-brand="HP" data-type="PC" data-price="599"
+                    data-sale="false" data-stock="in">
+
+                    <img src="../img/HPReverbG2.jpg" alt="HP Reverb G2 headset">
+
+                    <div class="product-info">
+
+                        <p class="product-brand">HP</p>
+
+                        <h3>HP Reverb G2</h3>
+
+                        <p>PC VR Headset</p>
+
+                        <div class="product-price">€599</div>
 
                         <span class="stock-status">In Stock</span>
 
@@ -542,9 +652,9 @@
     </main>
     <footer>
 
-        <a href="HTML/index.html" class="logo">
-            <img src="img/LogoDark.png" class="dark-logo" alt="VYRA VR">
-            <img src="img/LogoLight.png" class="light-logo" alt="VYRA VR">
+        <a href="/index.html" class="logo">
+            <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+            <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
         </a>
 
         <p>Explore beyond reality. Experience the future.</p>
@@ -556,8 +666,9 @@
     </footer>
 
 
-    <script src="../JS/script.js"></script>
     <script src="../JS/headsets.js"></script>
+    <script src="/script.js"></script>
 
 </body>
+
 </html>

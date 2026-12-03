@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,38 +8,42 @@
 
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../CSS/discover-movies.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
     <!-- NAVBAR -->
     <header>
         <nav class="navbar">
-            <a href="../index.html" class="logo">
-                <img src="../img/LogoDark.png" alt="VYRA VR Logo">
+            <a href="/index.html" class="logo">
+                <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
             </a>
 
             <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
+                <li><a href="/index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-
                 <li class="dropdown">
-                    <a href="#">Discover</a>
+                    <a href="#">Discover ▾</a>
                     <ul class="dropdown-menu">
                         <li><a href="headsets.html">VR Headsets</a></li>
                         <li><a href="movies.html">VR Movies</a></li>
                         <li><a href="games.html">VR Games</a></li>
                     </ul>
                 </li>
-
                 <li><a href="faq.html">FAQ</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="nav-buttons">
-                <a href="Login.html" class="login-btn">Login</a>
-                <button id="themeButton" class="theme-button">☀</button>
-                <button id="menuButton" class="menu-button">☰</button>
+            <div class="nav-right">
+                <a href="login.html" class="login-btn">Log In</a>
+                <button id="themeButton">☀︎</button>
             </div>
+
+            <button class="menu-icon" id="menuButton">☰</button>
         </nav>
     </header>
 
@@ -137,11 +141,17 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 VYRA VR. Explore Beyond Reality.</p>
+        <a href="/index.html" class="logo">
+            <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+            <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
+        </a>
+        <p>Explore beyond reality. Experience the future.</p>
+        <p class="copyright">© 2026 VYRA VR. All rights reserved.</p>
     </footer>
 
-    <script src="../JS/script.js"></script>
-    <script src="../JS/discover-movies.js"></script>
+    <script src="/script.js"></script>
+    <script src="/JS/discover-movies.js"></script>
 
 </body>
+
 </html>

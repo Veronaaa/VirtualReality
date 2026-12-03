@@ -172,12 +172,13 @@
 /* MOVIE CARDS */
 
 .movie-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 22px;
 }
 
 .movie-card {
+    flex: 0 1 calc((100% - 66px) / 4);
     background: #191827;
     border: 1px solid #29263d;
     border-radius: 13px;
@@ -329,8 +330,8 @@ body.light .movie-filters select {
 /* RESPONSIVE DESIGN */
 
 @media (max-width: 1000px) {
-    .movie-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .movie-card {
+        flex-basis: calc((100% - 22px) / 2);
     }
 
     .movies-hero h1 {
@@ -370,7 +371,8 @@ body.light .movie-filters select {
         width: 100%;
     }
 
-    .movie-grid {
-        grid-template-columns: 1fr;
+    .movie-card {
+        flex-basis: 100%;
     }
 }
+

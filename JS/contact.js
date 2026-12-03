@@ -36,11 +36,11 @@ themeButton.addEventListener("click", function() {
 
 const message = document.getElementById("message");
 
-        const characterCount = document.querySelector(".character-count");
+const characterCount = document.querySelector(".character-count");
 
-        message.addEventListener("input", function () {
+if (message && characterCount) {
+    message.addEventListener("input", function () {
+        characterCount.textContent = message.value.length + "/300";
+    });
 
-            characterCount.textContent =
-                message.value.length + "/300";
-
-        });
+}

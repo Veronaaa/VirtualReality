@@ -543,9 +543,9 @@ body.light .light-logo {
 }
 
 
-/* About Us Page */
+/* /* About Us Page */
 
-.section-heading {
+/* .section-heading {
     text-align: center;
     max-width: 650px;
     margin: 0 auto 55px;
@@ -566,12 +566,12 @@ body.light .light-logo {
     color: #aaa7ba;
     font-size: 15px;
     line-height: 1.8;
-}
+} */
 
 
 /* ABOUT HERO */
 
-.about-hero {
+/* .about-hero {
     min-height: 650px;
     padding: 100px 9%;
     display: flex;
@@ -641,13 +641,13 @@ body.light .light-logo {
     height: 100%;
     object-fit: cover;
     border-radius: 15px;
-    position: relative;
+    posit ion: relative;
 }
 
 
 /* MISSION AND VISION */
 
-.mission-section {
+/* .mission-section {
     padding: 100px 9%;
     background: #0b091b;
 }
@@ -689,11 +689,11 @@ body.light .light-logo {
     color: #aaa7ba;
     font-size: 14px;
     line-height: 1.9;
-}
+} */
 
 
 /* WHAT WE OFFER */
-
+/* 
 .offer-section {
     padding: 110px 9%;
 }
@@ -774,11 +774,11 @@ body.light .light-logo {
 .offer-content a:hover {
     color: white;
 }
-
+ */
 
 /* WHY CHOOSE VYRA */
 
-.why-section {
+/* .why-section {
     padding: 100px 9%;
     background: #0b091b;
 }
@@ -828,12 +828,12 @@ body.light .light-logo {
     color: #aaa7ba;
     font-size: 13px;
     line-height: 1.8;
-}
+} */
 
 
 /* OUR TEAM */
 
-.team-section {
+/* .team-section {
     padding: 110px 9% 50px;
 }
 
@@ -890,12 +890,12 @@ body.light .light-logo {
 .team-info p {
     color: #a970ff;
     font-size: 12px;
-}
+} */
 
 
 /* JOIN OUR TEAM */
 
-.join-team {
+/* .join-team {
     max-width: 1200px;
     margin: 0 auto 75px;
     padding: 35px 40px;
@@ -941,12 +941,12 @@ body.light .light-logo {
 .join-team-btn:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(133, 94, 255, 0.3);
-}
+} */
 
 
 /* FINAL CTA */
 
-.about-final {
+/*.about-final {
     margin: 75px 9% 100px;
     padding: 85px 30px;
     text-align: center;
@@ -977,7 +977,7 @@ body.light .light-logo {
     font-size: 14px;
     margin-bottom: 30px;
     line-height: 1.8;
-}
+} */
 
 
 /* FOOTER */
@@ -1031,7 +1031,7 @@ body.light *:not(header):not(header *):not(nav):not(nav *) {
     color: #171326 !important;
 }
 
-body.light *:not(.active):not(.dropdown-menu a):not(.login-btn){
+body.light *:not(.active):not(.dropdown-menu a):not(.login-btn):not(.product-badge):not(.sale-badge){
     color: #171326 !important;
 }
 
@@ -1942,7 +1942,7 @@ body.light .star-rating button.selected {
     }
 
     /* ABOUT US PAGE */
-     .about-hero {
+    /*  .about-hero {
         padding: 80px 6%;
         gap: 40px;
     }
@@ -1966,12 +1966,12 @@ body.light .star-rating button.selected {
     .offer-card:last-child {
         width: 100%;
         max-width: 550px;
-    }
+    } */
 
 
     /* CONTACT US PAGE */
 
-    .navbar {
+   /*  .navbar {
         gap: 17px;
     }
 
@@ -2004,7 +2004,7 @@ body.light .star-rating button.selected {
 
     .form-row {
         gap: 12px;
-    }
+    } */
 }
 
 @media (max-width: 768px) {
@@ -2170,7 +2170,7 @@ body.light .star-rating button.selected {
     }
 
     /* ABOUT US PAGE */
-    .join-team {
+    /* .join-team {
         flex-direction: column;
         align-items: flex-start;
         padding: 30px;
@@ -2234,12 +2234,12 @@ body.light .star-rating button.selected {
     .about-final {
         margin: 30px 5% 70px;
         padding: 65px 20px;
-    }
+    } */
 
 
     /* CONTACT US PAGE */
 
-    .navbar {
+    /* .navbar {
         order: 3;
         width: 100%;
         justify-content: center;
@@ -2272,7 +2272,7 @@ body.light .star-rating button.selected {
 
     .contact-form-section {
         width: 100%;
-    }
+    } */
 }
 
 @media (max-width: 480px) {
@@ -2295,7 +2295,7 @@ body.light .star-rating button.selected {
     }
 
     /* ABOUT US PAGE */
-     .about-hero-content h1 {
+     /* .about-hero-content h1 {
         font-size: 38px;
     }
 
@@ -2322,11 +2322,11 @@ body.light .star-rating button.selected {
     .mission-card {
         padding: 28px;
     }
-
+ */
 
     /* CONTACT US PAGE */
 
-     .logo {
+    /*  .logo {
         font-size: 20px;
     }
 
@@ -2400,5 +2400,5 @@ body.light .star-rating button.selected {
     .submit-btn {
         height: 48px;
         font-size: 13px;
-    }
+    } */
 }

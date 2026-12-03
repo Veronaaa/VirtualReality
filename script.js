@@ -303,16 +303,3 @@ if (reviewForm) {
 
     });
 }
-
-/* TEXT BOX CHARACTER COUNTER */
-
-const message = document.getElementById("message");
-
-        const characterCount = document.querySelector(".character-count");
-
-        message.addEventListener("input", function () {
-
-            characterCount.textContent =
-                message.value.length + "/300";
-
-        });
