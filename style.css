@@ -26,6 +26,20 @@ header {
     border-bottom: 1px solid #292044;
 }
 
+header {
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar {
+    position: relative;
+    z-index: 1000;
+}
+
+.dropdown-menu {
+    z-index: 1001;
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;

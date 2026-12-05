@@ -24,10 +24,17 @@ header {
     border-bottom: 1px solid #292044;
 }
 
+header {
+    position: relative;
+    z-index: 1000;
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
+    z-index: 1000;
 }
 
 
@@ -105,7 +112,9 @@ body.light .light-logo {
     border-radius: 12px;
     padding: 10px;
     border: 1px solid #393052;
+    z-index: 1001;
 }
+
 
 .dropdown-menu li a {
     display: block;
