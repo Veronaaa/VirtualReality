@@ -263,3 +263,72 @@ clearFilters.addEventListener("click", function() {
 filterProducts();
 
 
+
+/* POPULAR PRODUCTS SLIDER */
+
+let slides = document.querySelectorAll(".popular-slide");
+let prevSlide = document.getElementById("prevSlide");
+let nextSlide = document.getElementById("nextSlide");
+let sliderDots = document.getElementById("sliderDots");
+
+let currentSlide = 0;
+
+slides.forEach(function(slide, index) {
+
+    let dot = document.createElement("button");
+
+    dot.classList.add("slider-dot");
+
+    if (index === 0) {
+        dot.classList.add("active");
+    }
+
+    dot.addEventListener("click", function() {
+        currentSlide = index;
+        showSlide();
+    });
+
+    sliderDots.appendChild(dot);
+
+});
+
+function showSlide() {
+
+    slides.forEach(function(slide) {
+        slide.classList.remove("active");
+    });
+
+    let dots = document.querySelectorAll(".slider-dot");
+
+    dots.forEach(function(dot) {
+        dot.classList.remove("active");
+    });
+
+    slides[currentSlide].classList.add("active");
+    dots[currentSlide].classList.add("active");
+
+}
+
+nextSlide.addEventListener("click", function() {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    showSlide();
+
+});
+
+prevSlide.addEventListener("click", function() {
+
+    currentSlide--;
+
+    if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+    }
+
+    showSlide();
+
+});

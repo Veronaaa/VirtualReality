@@ -52,24 +52,134 @@
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- POPULAR PRODUCTS SLIDER -->
 
-        <section class="headsets-hero">
+        <section class="popular-section">
 
-            <div class="hero-content">
+            <div class="popular-slider">
 
-                <p class="section-label">VYRA VR COLLECTION</p>
 
-                <h1>FIND YOUR NEXT REALITY</h1>
+                <button class="slider-arrow prev" id="prevSlide">&#10094;</button>
 
-                <p>
-                    Discover the world of virtual reality.
-                    Find the headset that matches your imagination.
-                </p>
+                <div class="popular-track" id="popularTrack">
 
-                <a href="#headset-collection" class="hero-button btn-border">
-                    Explore Headsets
-                </a>
+                    <div class="popular-heading">
+                        <h1>Popular <span>Right Now</span></h1>
+                    </div>
+
+                    <!-- PRODUCT 1 -->
+                    <article class="popular-slide active">
+                        <div class="popular-image">
+                            <img src="/img/MetaQuest3.webp" alt="Meta Quest 3 headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <h2>Meta Quest 3</h2>
+                            <p>
+                                Experience standalone virtual reality and mixed reality
+                                with impressive visuals and powerful performance.
+                            </p>
+                            <h3>€549</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                    <!-- PRODUCT 2 -->
+                    <article class="popular-slide">
+                        <div class="popular-image">
+                            <img src="../img/ValveIndex.jpg" alt="Valve Index headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <h2>Valve Index</h2>
+                            <p>
+                                Enjoy an immersive PC VR experience with precise
+                                tracking and high-quality virtual reality controls.
+                            </p>
+                            <h3>€999</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                    <!-- PRODUCT 3 -->
+                    <article class="popular-slide">
+                        <div class="popular-image">
+                            <img src="../img/Pico4.jpg" alt="PICO 4 headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <h2>PICO 4</h2>
+                            <p>
+                                Discover standalone virtual reality with a lightweight
+                                design and an immersive viewing experience.
+                            </p>
+                            <h3>€399</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                    <!-- PRODUCT 4 -->
+                    <article class="popular-slide">
+                        <div class="popular-image">
+                            <img src="../img/HTCVivePro2.jpg" alt="HTC Vive Pro 2 headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <h2>HTC Vive Pro 2</h2>
+                            <p>
+                                Step into detailed PC virtual reality with
+                                high-resolution visuals and immersive experiences.
+                            </p>
+                            <h3>€799</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                    <!-- PRODUCT 5 -->
+                    <article class="popular-slide">
+                        <div class="popular-image">
+                            <img src="/img/HTCViveXRElite.avif" alt="HTC Vive XR Elite headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <h2>HTC Vive XR Elite</h2>
+                            <p>
+                                Explore standalone mixed reality with a compact
+                                headset designed for immersive experiences.
+                            </p>
+                            <h3>€1099</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                    <!-- PRODUCT 6 -->
+                    <article class="popular-slide">
+                        <div class="popular-image">
+                            <img src="../img/BigscreenBeyond.webp" alt="Bigscreen Beyond headset">
+                        </div>
+
+                        <div class="popular-content">
+                            <span class="popular-badge">PREMIUM</span>
+                            <h2>Bigscreen Beyond</h2>
+                            <p>
+                                Experience premium PC virtual reality in an
+                                exceptionally compact and lightweight headset.
+                            </p>
+                            <h3>€1199</h3>
+                            <a href="#productGrid">Explore Headsets</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <button class="slider-arrow next" id="nextSlide">&#10095;</button>
+
+                <div class="slider-dots" id="sliderDots"></div>
 
             </div>
 
@@ -520,6 +630,8 @@
                 <article class="product-card" data-name="Valve Index" data-brand="Valve" data-type="PC" data-price="999"
                     data-sale="false" data-stock="in">
 
+                    <span class="product-badge">POPULAR</span>
+
                     <img src="../img/ValveIndex.jpg" alt="Valve Index headset">
 
                     <div class="product-info">
@@ -597,6 +709,8 @@
 
                 <article class="product-card" data-name="Bigscreen Beyond" data-brand="Bigscreen" data-type="PC"
                     data-price="1199" data-sale="false" data-stock="out">
+
+                    <span class="product-badge">POPULAR</span>
 
                     <img src="../img/BigscreenBeyond.webp" alt="Bigscreen Beyond headset">
 

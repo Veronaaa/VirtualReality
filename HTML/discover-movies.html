@@ -1,21 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>VYRA VR | Discover VR Movies</title>
-
-    <!-- SHARED CSS -->
-    <link rel="stylesheet" href="../style.css">
-
-    <!-- PAGE CSS -->
     <link rel="stylesheet" href="../CSS/discover-movies.css">
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <!-- A-FRAME LIBRARY -->
-    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
 </head>
 
 <body>
@@ -23,48 +18,34 @@
     <!-- NAVBAR -->
     <header>
         <nav class="navbar">
-
-            <a href="../index.html" class="logo">
-                <img src="../img/LogoDark.png" alt="VYRA VR Logo">
+            <a href="/index.html" class="logo">
+                <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
             </a>
 
             <ul class="nav-links">
-
-                <li><a href="../index.html">Home</a></li>
-
+                <li><a href="/index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-
                 <li class="dropdown">
-                    <a href="#">Discover</a>
-
+                    <a href="#" class="active">Discover ▾</a>
                     <ul class="dropdown-menu">
                         <li><a href="headsets.html">VR Headsets</a></li>
                         <li><a href="movies.html">VR Movies</a></li>
                         <li><a href="games.html">VR Games</a></li>
                     </ul>
                 </li>
-
                 <li><a href="faq.html">FAQ</a></li>
-
                 <li><a href="contact.html">Contact</a></li>
-
             </ul>
 
-            <div class="nav-buttons">
-
-                <a href="Login.html" class="login-btn">Login</a>
-
-                <button id="themeButton" class="theme-button">
-                    ☀
-                </button>
-
-                <button id="menuButton" class="menu-button">
-                    ☰
-                </button>
-
+            <div class="nav-right">
+                <a href="login.html" class="login-btn">Log In</a>
+                <button id="themeButton">☀︎</button>
             </div>
 
+            <button class="menu-icon" id="menuButton">☰</button>
         </nav>
+
     </header>
 
 
@@ -108,11 +89,9 @@
 
                 <!-- READY PLAYER ONE -->
 
-                <button class="experience-card"
-                    data-movie="ready-player-one">
+                <button class="experience-card" data-movie="ready-player-one">
 
-                    <img src="../img/ready-player-one.jpg"
-                        alt="Ready Player One">
+                    <img src="../img/ready-player-one.jpg" alt="Ready Player One">
 
                     <div class="experience-card-info">
 
@@ -129,11 +108,9 @@
 
                 <!-- AVATAR -->
 
-                <button class="experience-card"
-                    data-movie="avatar">
+                <button class="experience-card" data-movie="avatar">
 
-                    <img src="../img/avatar.jpg"
-                        alt="Avatar">
+                    <img src="../img/avatar.jpg" alt="Avatar">
 
                     <div class="experience-card-info">
 
@@ -150,11 +127,9 @@
 
                 <!-- STAR WARS -->
 
-                <button class="experience-card"
-                    data-movie="starwars">
+                <button class="experience-card" data-movie="starwars">
 
-                    <img src="../img/starwars.jpg"
-                        alt="Star Wars">
+                    <img src="../img/starwars.jpg" alt="Star Wars">
 
                     <div class="experience-card-info">
 
@@ -171,11 +146,9 @@
 
                 <!-- AVENGERS -->
 
-                <button class="experience-card"
-                    data-movie="avengers">
+                <button class="experience-card" data-movie="avengers">
 
-                    <img src="../img/avengers.jpg"
-                        alt="Avengers Infinity War">
+                    <img src="../img/avengers.jpg" alt="Avengers Infinity War">
 
                     <div class="experience-card-info">
 
@@ -215,21 +188,11 @@
 
                 <!-- A-FRAME 360 SCENE -->
 
-                <a-scene
-                    id="vrScene"
-                    embedded
-                    vr-mode-ui="enabled: true"
-                    loading-screen="enabled: false">
+                <a-scene id="vrScene" embedded vr-mode-ui="enabled: true" loading-screen="enabled: false">
 
                     <a-assets>
 
-                        <video
-                            id="vrVideo"
-                            preload="auto"
-                            playsinline
-                            webkit-playsinline
-                            crossorigin="anonymous"
-                            loop>
+                        <video id="vrVideo" preload="auto" playsinline webkit-playsinline crossorigin="anonymous" loop>
                         </video>
 
                     </a-assets>
@@ -237,19 +200,13 @@
 
                     <!-- 360 VIDEO -->
 
-                    <a-videosphere
-                        id="videoSphere"
-                        src="#vrVideo"
-                        rotation="0 -90 0">
+                    <a-videosphere id="videoSphere" src="#vrVideo" rotation="0 -90 0">
                     </a-videosphere>
 
 
                     <!-- CAMERA -->
 
-                    <a-camera
-                        id="vrCamera"
-                        look-controls="enabled: true"
-                        wasd-controls="enabled: false">
+                    <a-camera id="vrCamera" look-controls="enabled: true" wasd-controls="enabled: false">
                     </a-camera>
 
                 </a-scene>
@@ -322,9 +279,12 @@
 
     <!-- JAVASCRIPT -->
 
+    <script src="../JS/discover-movies.js"></script>
+
     <script src="../JS/script.js"></script>
 
-    <script src="../JS/discover-movies.js"></script>
+    <!-- A-FRAME LIBRARY -->
+    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
 
 </body>
 
