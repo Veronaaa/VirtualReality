@@ -1,177 +1,272 @@
 
-/* SELECT ENVIRONMENTS */
+/* MOVIE INFORMATION */
 
-let environmentCards = document.querySelectorAll(".environment-card");
+let movies = {
 
-let viewerScene = document.getElementById("viewerScene");
-let viewerTitle = document.getElementById("viewerTitle");
-let viewerInstruction = document.getElementById("viewerInstruction");
-let viewerWelcome = document.getElementById("viewerWelcome");
-
-let viewerSection = document.getElementById("viewerSection");
-
-let currentPosition = 50;
-let isDragging = false;
-let startX = 0;
-let startPosition = 50;
-
-/* ENVIRONMENT IMAGES */
-
-let scenes = {
-    space: {
-        title: "Journey Through Space",
-        image: "../img/space-360.jpg"
+    "ready-player-one": {
+        title: "Ready Player One",
+        video: "../videos/ready-player-one-360.mp4"
     },
 
-    ocean: {
-        title: "Deep Blue World",
-        image: "../img/ocean-360.jpg"
+    "avatar": {
+        title: "Avatar",
+        video: "../videos/avatar-360.mp4"
     },
 
-    forest: {
-        title: "Mystery of the Forest",
-        image: "../img/forest-360.jpg"
+    "starwars": {
+        title: "Star Wars",
+        video: "../videos/starwars-360.mp4"
     },
 
-    mountain: {
-        title: "Above the Clouds",
-        image: "../img/mountain-360.jpg"
+    "avengers": {
+        title: "Avengers: Infinity War",
+        video: "../videos/avengers-360.mp4"
     }
+
 };
 
-/* OPEN SELECTED ENVIRONMENT */
 
-function openScene(sceneName) {
+/* GET HTML ELEMENTS */
 
-    let selectedScene = scenes[sceneName];
+let movieCards = document.querySelectorAll(".experience-card");
 
-    if (!selectedScene) {
-        return;
-    }
+let video = document.getElementById("vrVideo");
 
-    viewerScene.style.backgroundImage = "url('" + selectedScene.image + "')";
-    viewerTitle.textContent = selectedScene.title;
-    viewerInstruction.textContent = "Drag inside the scene to look around.";
+let videoSphere = document.getElementById("videoSphere");
 
-    viewerWelcome.style.display = "none";
+let viewerTitle = document.getElementById("viewerTitle");
 
-    currentPosition = 50;
-    viewerScene.style.backgroundPosition = currentPosition + "% center";
+let viewerInstruction = document.getElementById("viewerInstruction");
 
-    environmentCards.forEach(function(card) {
-        card.classList.remove("active");
-    });
+let playPauseButton = document.getElementById("playPauseButton");
 
-    document.querySelector('[data-scene="' + sceneName + '"]').classList.add("active");
-
-    viewerSection.scrollIntoView({
-        behavior: "smooth"
-    });
-}
-
-/* CLICK ON ENVIRONMENT CARDS */
-
-environmentCards.forEach(function(card) {
-
-    card.addEventListener("click", function() {
-
-        let sceneName = card.dataset.scene;
-
-        openScene(sceneName);
-
-    });
-
-});
-
-/* DRAG TO LOOK AROUND */
-
-viewerScene.addEventListener("mousedown", function(event) {
-
-    if (!viewerScene.style.backgroundImage) {
-        return;
-    }
-
-    isDragging = true;
-    startX = event.clientX;
-    startPosition = currentPosition;
-
-    viewerScene.classList.add("dragging");
-
-});
-
-document.addEventListener("mousemove", function(event) {
-
-    if (!isDragging) {
-        return;
-    }
-
-    let difference = event.clientX - startX;
-
-    currentPosition = startPosition - difference / 5;
-
-    viewerScene.style.backgroundPosition = currentPosition + "% center";
-
-});
-
-document.addEventListener("mouseup", function() {
-
-    isDragging = false;
-    viewerScene.classList.remove("dragging");
-
-});
-
-/* TOUCH SUPPORT FOR MOBILE */
-
-viewerScene.addEventListener("touchstart", function(event) {
-
-    if (!viewerScene.style.backgroundImage) {
-        return;
-    }
-
-    isDragging = true;
-    startX = event.touches[0].clientX;
-    startPosition = currentPosition;
-
-}, { passive: true });
-
-viewerScene.addEventListener("touchmove", function(event) {
-
-    if (!isDragging) {
-        return;
-    }
-
-    let difference = event.touches[0].clientX - startX;
-
-    currentPosition = startPosition - difference / 5;
-
-    viewerScene.style.backgroundPosition = currentPosition + "% center";
-
-}, { passive: true });
-
-viewerScene.addEventListener("touchend", function() {
-    isDragging = false;
-});
-
-/* RESET VIEW */
+let soundButton = document.getElementById("soundButton");
 
 let resetViewButton = document.getElementById("resetViewButton");
 
-resetViewButton.addEventListener("click", function() {
+let fullscreenButton = document.getElementById("fullscreenButton");
 
-    currentPosition = 50;
-    viewerScene.style.backgroundPosition = "50% center";
+let videoViewer = document.querySelector(".video-viewer");
+
+let vrCamera = document.getElementById("vrCamera");
+
+
+/* CURRENT MOVIE */
+
+let currentMovie = null;
+
+
+/* LOAD SELECTED MOVIE */
+
+function openMovie(movieName) {
+
+    let selectedMovie = movies[movieName];
+
+    if (!selectedMovie) {
+        return;
+    }
+
+    // Stop previous video
+
+    video.pause();
+
+    // Save selected movie
+
+    currentMovie = movieName;
+
+    // Load new video
+
+    video.src = selectedMovie.video;
+
+    video.load();
+
+    // Update 360 video sphere
+
+    videoSphere.setAttribute("src", "#vrVideo");
+
+    // Update title and instructions
+
+    viewerTitle.textContent = selectedMovie.title;
+
+    viewerInstruction.textContent =
+        "Your 360° video is loading. Please wait.";
+
+    // Reset sound and buttons
+
+    video.muted = true;
+
+    playPauseButton.textContent = "▶ Play";
+
+    soundButton.textContent = "🔇 Sound Off";
+
+    playPauseButton.disabled = true;
+
+    soundButton.disabled = true;
+
+    // Highlight selected movie
+
+    movieCards.forEach(function(card) {
+
+        card.classList.remove("active");
+
+    });
+
+    let selectedCard = document.querySelector(
+        '[data-movie="' + movieName + '"]'
+    );
+
+    if (selectedCard) {
+
+        selectedCard.classList.add("active");
+
+    }
+
+    // Reset camera
+
+    resetCamera();
+
+    // Scroll to video player
+
+    document.getElementById("viewerSection").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+/* CLICK ON MOVIE CARDS */
+
+movieCards.forEach(function(card) {
+
+    card.addEventListener("click", function() {
+
+        let movieName = card.dataset.movie;
+
+        openMovie(movieName);
+
+    });
 
 });
 
-/* FULLSCREEN */
 
-let fullscreenButton = document.getElementById("fullscreenButton");
+/* VIDEO LOADING */
+
+video.addEventListener("canplay", function() {
+
+    playPauseButton.disabled = false;
+
+    soundButton.disabled = false;
+
+    viewerInstruction.textContent =
+        "Your 360° video is ready. Press Play to begin.";
+
+});
+
+
+/* PLAY AND PAUSE */
+
+playPauseButton.addEventListener("click", function() {
+
+    if (!currentMovie) {
+        return;
+    }
+
+    if (video.paused) {
+
+        video.play().then(function() {
+
+            playPauseButton.textContent = "❚❚ Pause";
+
+            viewerInstruction.textContent =
+                "Drag your mouse to explore the 360° world.";
+
+        }).catch(function() {
+
+            viewerInstruction.textContent =
+                "The video could not play. Check the video file.";
+
+        });
+
+    } else {
+
+        video.pause();
+
+        playPauseButton.textContent = "▶ Play";
+
+    }
+
+});
+
+
+/* UPDATE PLAY BUTTON */
+
+video.addEventListener("play", function() {
+
+    playPauseButton.textContent = "❚❚ Pause";
+
+});
+
+video.addEventListener("pause", function() {
+
+    playPauseButton.textContent = "▶ Play";
+
+});
+
+
+/* SOUND ON AND OFF */
+
+soundButton.addEventListener("click", function() {
+
+    video.muted = !video.muted;
+
+    if (video.muted) {
+
+        soundButton.textContent = "🔇 Sound Off";
+
+    } else {
+
+        soundButton.textContent = "🔊 Sound On";
+
+    }
+
+});
+
+
+/* RESET CAMERA VIEW */
+
+function resetCamera() {
+
+    if (vrCamera) {
+
+        vrCamera.setAttribute("rotation", {
+            x: 0,
+            y: 0,
+            z: 0
+        });
+
+    }
+
+}
+
+resetViewButton.addEventListener("click", function() {
+
+    resetCamera();
+
+});
+
+
+/* FULLSCREEN */
 
 fullscreenButton.addEventListener("click", function() {
 
     if (!document.fullscreenElement) {
 
-        viewerScene.requestFullscreen();
+        videoViewer.requestFullscreen().catch(function() {
+
+            viewerInstruction.textContent =
+                "Fullscreen is not available in this browser.";
+
+        });
 
     } else {
 
@@ -181,11 +276,29 @@ fullscreenButton.addEventListener("click", function() {
 
 });
 
-/* OPEN A SCENE FROM THE MOVIES PAGE LINK */
+
+/* LOAD MOVIE FROM URL */
 
 let urlParameters = new URLSearchParams(window.location.search);
-let selectedMovie = urlParameters.get("scene");
 
-if (selectedMovie && scenes[selectedMovie]) {
-    openScene(selectedMovie);
+let selectedMovie = urlParameters.get("movie");
+
+if (selectedMovie && movies[selectedMovie]) {
+
+    openMovie(selectedMovie);
+
 }
+
+
+/* VIDEO ERROR */
+
+video.addEventListener("error", function() {
+
+    playPauseButton.disabled = true;
+
+    soundButton.disabled = true;
+
+    viewerInstruction.textContent =
+        "Video could not be loaded. Check the video filename and location.";
+
+});
