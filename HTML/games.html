@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VYRA VR | VR Games</title>
+
+   
+    <link rel="stylesheet" href="../style.css">
+
+   
+    <link rel="stylesheet" href="../CSS/games.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <button class="menu-icon" id="menuButton">☰</button>
+
+            <a href="../index.html" class="logo">
+                <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="../img/LogoLight.png" class="light-logo" alt="VYRA VR">
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="../index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+
+                    <a href="#">Discover ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="headsets.html">VR Headsets</a></li>
+                        <li><a href="movies.html">VR Movies</a></li>
+                        <li><a href="games.html" class="active">VR Games</a></li>
+                    </ul>
+
+                </li>
+
+                <li><a href="faq.html">FAQ</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-right">
+
+                <a href="Login.html" class="login-btn">Log In</a>
+
+                <button id="themeButton">☀︎</button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="games-hero">
+
+            <div class="games-hero-content">
+
+                <p class="section-label">VYRA VR GAMING COLLECTION</p>
+
+                <h1>ENTER THE GAME</h1>
+
+                <p>
+                    Discover exciting virtual worlds, challenge yourself
+                    and experience gaming like never before.
+                </p>
+
+                <a href="#game-collection" class="games-hero-button">
+                    Explore Games
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME COLLECTION -->
+
+        <section class="game-collection" id="game-collection">
+
+            <div class="section-heading">
+
+                <p class="section-label">EXPLORE OUR COLLECTION</p>
+
+                <h2>Find Your Next Adventure</h2>
+
+                <p>
+                    Discover your favorite VR games and choose
+                    the experience that matches your style.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+
+            <div class="filter-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a VR game...">
+
+                <button type="button" id="filterToggle" class="filter-toggle">
+
+                    <span>☷ Filters & Sorting</span>
+
+                    <span id="filterArrow">⌄</span>
+
+                </button>
+
+
+                <div class="filter-panel" id="filterPanel">
+
+                    <div class="filter-grid">
+
+                        <!-- SORT -->
+
+                        <div class="filter-group">
+
+                            <label for="sortFilter">Sort by</label>
+
+                            <select id="sortFilter">
+
+                                <option value="default">Default</option>
+
+                                <option value="low">Price: Low to High</option>
+
+                                <option value="high">Price: High to Low</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- GENRE -->
+
+                        <div class="filter-group">
+
+                            <label for="genreFilter">Genre</label>
+
+                            <select id="genreFilter">
+
+                                <option value="all">All Genres</option>
+
+                                <option value="Action">Action</option>
+
+                                <option value="Adventure">Adventure</option>
+
+                                <option value="Rhythm">Rhythm</option>
+
+                                <option value="Simulation">Simulation</option>
+
+                                <option value="Horror">Horror</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PLATFORM -->
+
+                        <div class="filter-group">
+
+                            <label for="platformFilter">Platform</label>
+
+                            <select id="platformFilter">
+
+                                <option value="all">All Platforms</option>
+
+                                <option value="Standalone">Standalone VR</option>
+
+                                <option value="PC VR">PC VR</option>
+
+                                <option value="PlayStation VR2">PlayStation VR2</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- AVAILABILITY -->
+
+                        <div class="filter-group">
+
+                            <label for="availabilityFilter">Availability</label>
+
+                            <select id="availabilityFilter">
+
+                                <option value="all">All Games</option>
+
+                                <option value="in">Available</option>
+
+                                <option value="out">Unavailable</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- OFFERS -->
+
+                        <div class="filter-group">
+
+                            <label for="saleFilter">Offers</label>
+
+                            <select id="saleFilter">
+
+                                <option value="all">All Offers</option>
+
+                                <option value="sale">On Sale</option>
+
+                                <option value="regular">Regular Price</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- MAXIMUM PRICE -->
+
+                        <div class="filter-group">
+
+                            <label for="maxPrice">Maximum Price (€)</label>
+
+                            <input
+                                type="number"
+                                id="maxPrice"
+                                placeholder="Enter maximum price"
+                                min="0">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FILTER BUTTONS -->
+
+                    <div class="filter-buttons">
+
+                        <button type="button" id="applyFilters">
+                            Apply Filters
+                        </button>
+
+                        <button type="button" id="clearFilters">
+                            Clear Filters
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="product-count" id="productCount"></p>
+
+
+            <!-- GAME PRODUCTS -->
+
+            <div class="game-grid" id="gameGrid">
+
+
+                <!-- BEAT SABER -->
+
+                <article class="game-card"
+                    data-name="Beat Saber"
+                    data-genre="Rhythm"
+                    data-platform="Standalone"
+                    data-price="29.99"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <span class="game-badge">POPULAR</span>
+
+                    <img src="../img/game1.jfif" alt="Beat Saber">
+
+                    <div class="game-info">
+
+                        <p class="game-category">RHYTHM</p>
+
+                        <h3>Beat Saber</h3>
+
+                        <p>Slash through beats and enjoy an exciting rhythm experience.</p>
+
+                        <div class="game-price">€29.99</div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SUPERHOT VR -->
+
+                <article class="game-card"
+                    data-name="SUPERHOT VR"
+                    data-genre="Action"
+                    data-platform="PC VR"
+                    data-price="19.99"
+                    data-sale="true"
+                    data-stock="in">
+
+                    <span class="game-badge sale-badge">ON SALE</span>
+
+                    <img src="../img/game2.jfif" alt="SUPERHOT VR">
+
+                    <div class="game-info">
+
+                        <p class="game-category">ACTION</p>
+
+                        <h3>SUPERHOT VR</h3>
+
+                        <p>Fight your enemies in a world where time moves when you move.</p>
+
+                        <div class="game-price">
+                            <span class="old-price">€24.99</span> €19.99
+                        </div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JOB SIMULATOR -->
+
+                <article class="game-card"
+                    data-name="Job Simulator"
+                    data-genre="Simulation"
+                    data-platform="Standalone"
+                    data-price="19.99"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <img src="../img/game3.jfif" alt="Job Simulator">
+
+                    <div class="game-info">
+
+                        <p class="game-category">SIMULATION</p>
+
+                        <h3>Job Simulator</h3>
+
+                        <p>Discover a funny virtual world where you experience different jobs.</p>
+
+                        <div class="game-price">€19.99</div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- WALKING DEAD -->
+
+                <article class="game-card"
+                    data-name="The Walking Dead Saints and Sinners"
+                    data-genre="Horror"
+                    data-platform="PlayStation VR2"
+                    data-price="39.99"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <span class="game-badge">ADVENTURE</span>
+
+                    <img src="../img/game4.jfif" alt="The Walking Dead Saints and Sinners">
+
+                    <div class="game-info">
+
+                        <p class="game-category">HORROR</p>
+
+                        <h3>The Walking Dead: Saints & Sinners</h3>
+
+                        <p>Survive a dangerous world filled with challenging decisions.</p>
+
+                        <div class="game-price">€39.99</div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- AMONG US VR -->
+
+                <article class="game-card"
+                    data-name="Among Us VR"
+                    data-genre="Action"
+                    data-platform="Standalone"
+                    data-price="9.99"
+                    data-sale="true"
+                    data-stock="in">
+
+                    <span class="game-badge sale-badge">ON SALE</span>
+
+                    <img src="../img/game5.jfif" alt="Among Us VR">
+
+                    <div class="game-info">
+
+                        <p class="game-category">ACTION</p>
+
+                        <h3>Among Us VR</h3>
+
+                        <p>Work together, complete tasks and discover who the impostor is.</p>
+
+                        <div class="game-price">
+                            <span class="old-price">€12.99</span> €9.99
+                        </div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ARIZONA SUNSHINE 2 -->
+
+                <article class="game-card"
+                    data-name="Arizona Sunshine 2"
+                    data-genre="Adventure"
+                    data-platform="PC VR"
+                    data-price="49.99"
+                    data-sale="false"
+                    data-stock="in">
+
+                    <img src="../img/game6.jfif" alt="Sunshine 2" >
+
+                    <div class="game-info">
+
+                        <p class="game-category">ADVENTURE</p>
+
+                        <h3>Arizona Sunshine 2</h3>
+
+                        <p>Explore a dangerous world and experience an exciting adventure.</p>
+
+                        <div class="game-price">€49.99</div>
+
+                        <span class="game-stock">Available</span>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <p class="no-games" id="noGames">
+                No games match your filters.
+            </p>
+
+        </section>
+
+    </main>
+
+
+   <footer>
+
+        <a href="HTML/index.html" class="logo">
+            <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+            <img src="../img/LogoLight.png" class="light-logo" alt="VYRA VR">
+        </a>
+
+        <p>Explore beyond reality. Experience the future.</p>
+
+        <p class="copyright">
+            © 2026 VYRA VR. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="../JS/script.js"></script>
+
+    <script src="../JS/games.js"></script>
+
+</body>
+
+</html>
