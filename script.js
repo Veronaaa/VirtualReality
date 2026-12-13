@@ -119,7 +119,7 @@ if (reviewsTrack && nextReview && previousReview) {
 
     }
 
-    function nextSlide() {
+    function nextReviewSlide() {
 
         let cards = reviewsTrack.querySelectorAll(".review-card");
         let maxIndex = Math.max(0, cards.length - getVisibleReviews());
@@ -134,7 +134,7 @@ if (reviewsTrack && nextReview && previousReview) {
 
     }
 
-    function previousSlide() {
+    function previousReviewSlide() {
 
         let cards = reviewsTrack.querySelectorAll(".review-card");
         let maxIndex = Math.max(0, cards.length - getVisibleReviews());
@@ -154,18 +154,18 @@ if (reviewsTrack && nextReview && previousReview) {
         clearInterval(reviewTimer);
 
         reviewTimer = setInterval(function() {
-            nextSlide();
+            nextReviewSlide();
         }, 5000);
 
     }
 
     nextReview.addEventListener("click", function() {
-        nextSlide();
+        nextReviewSlide();
         startReviewSlider();
     });
 
     previousReview.addEventListener("click", function() {
-        previousSlide();
+        previousReviewSlide();
         startReviewSlider();
     });
 

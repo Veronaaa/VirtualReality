@@ -7,6 +7,7 @@
     <meta name="author" content="Ledian Gashi">
     <title>VYRA VR | Register</title>
     <link rel="stylesheet" href="/CSS/register.css">
+    <link rel="stylesheet" href="/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -98,11 +99,15 @@
                         <input type="text" id="fullName" placeholder="Full Name" autocomplete="name" required>
                     </div>
 
+                    <p class="register-error" id="nameError"></p>
+
                     <div class="register-input-group">
                         <i class="fa-regular fa-envelope"></i>
                         <input type="email" id="registerEmail" placeholder="Email Address" autocomplete="email"
                             required>
                     </div>
+
+                    <p class="register-error" id="emailError"></p>
 
                     <div class="register-input-group">
                         <i class="fa-solid fa-lock"></i>
@@ -115,6 +120,8 @@
                         </button>
                     </div>
 
+                    <p class="register-error" id="passwordError"></p>
+
                     <div class="register-input-group">
                         <i class="fa-solid fa-lock"></i>
                         <input type="password" id="confirmPassword" placeholder="Confirm Password"
@@ -125,6 +132,8 @@
                             <i class="fa-solid fa-eye"></i>
                         </button>
                     </div>
+
+                    <p class="register-error" id="confirmPasswordError"></p>
 
                     <button type="submit" class="register-submit">
                         <span>Register</span>
@@ -146,7 +155,7 @@
 
                 <p class="register-bottom-text">
                     Already have an account?
-                    <a href="login.html">Log in</a>
+                    <a href="login.html" class="ignore">Log in</a>
                 </p>
 
                 <p class="register-message" id="formMessage"></p>
@@ -167,6 +176,7 @@
 
 
     <script src="/JS/register.js"></script>
+    <script src="/script.js"></script>
 
 </body>
 

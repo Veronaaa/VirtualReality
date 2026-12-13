@@ -573,7 +573,7 @@ body.light .logo {
 }
 
 body.light .logo img {
-    width: 183px !important;
+    width: 150px !important;
     height: auto !important;
 }
 
@@ -590,6 +590,10 @@ body.light #themeButton {
 
 body.light #themeButton:hover {
     border: 1px solid #a970ff !important;
+}
+
+body.light .menu-icon {
+    color: #000;
 }
 
 /* Contact Section */
@@ -806,7 +810,6 @@ body.light footer {
 
     .login-btn,
     .signup-btn {
-        padding: 8px 12px;
         font-size: 11px;
     }
 
@@ -817,6 +820,8 @@ body.light footer {
     .navbar a {
         font-size: 11px;
     }
+
+    
 
 
     /* CONTACT US PAGE */

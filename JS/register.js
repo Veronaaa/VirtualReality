@@ -44,19 +44,68 @@ registerForm.addEventListener("submit", function (event) {
 
     event.preventDefault();
 
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("registerEmail").value.trim();
     const password = document.getElementById("registerPassword").value;
     const confirmPassword = document.getElementById("confirmPassword").value;
 
-    if (password !== confirmPassword) {
+    // Regular expressions
+    let nameRegex = /^[A-Za-zÇçËë\s'-]{2,}$/;
+    let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let passwordRegex = /^(?=.*[A-Z])(?=.*[0-9])[a-zA-Z0-9]{8,}$/;
 
-        formMessage.textContent = "Passwords do not match.";
-        return;
+    // Clear previous messages
+    document.getElementById("nameError").textContent = "";
+    document.getElementById("emailError").textContent = "";
+    document.getElementById("passwordError").textContent = "";
+    document.getElementById("confirmPasswordError").textContent = "";
+    formMessage.textContent = "";
 
+    let valid = true;
+
+    // Name validation
+    if (!nameRegex.test(fullName)) {
+        document.getElementById("nameError").textContent =
+            "Please enter a valid full name!";
+        valid = false;
     }
 
-    formMessage.textContent = "Registration form submitted successfully!";
+    // Email validation
+    if (!emailRegex.test(email)) {
+        document.getElementById("emailError").textContent =
+            "Please enter a valid email address!";
+        valid = false;
+    }
+
+    // Password validation
+
+    if (!passwordRegex.test(password)) {
+        document.getElementById("passwordError").textContent =
+            "Password must contain at least 8 characters, one uppercase letter and one number!";
+        valid = false;
+    }
+
+    // Confirm password validation
+
+    if (confirmPassword === "") {
+        document.getElementById("confirmPasswordError").textContent =
+            "Please confirm your password!";
+        valid = false;
+    } else if (password !== confirmPassword) {
+        document.getElementById("confirmPasswordError").textContent =
+            "Passwords do not match!";
+        valid = false;
+    }
+
+    // Successful registration
+
+    if (valid) {
+        formMessage.textContent =
+            "Registration form submitted successfully!";
+    }
 
 });
+
 
 
 /* 3. GOOGLE BUTTON */

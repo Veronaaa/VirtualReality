@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,61 +7,46 @@
 
     <title>VYRA VR | VR Games</title>
 
-   
-    <link rel="stylesheet" href="../style.css">
-
-   
-    <link rel="stylesheet" href="../CSS/games.css">
-
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/CSS/games.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
 
     <!-- HEADER AND NAVIGATION -->
 
+
     <header>
-
         <nav class="navbar">
-
-            <button class="menu-icon" id="menuButton">☰</button>
-
-            <a href="../index.html" class="logo">
-                <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
-                <img src="../img/LogoLight.png" class="light-logo" alt="VYRA VR">
+            <a href="/index.html" class="logo">
+                <img src="/img/LogoDark.png" class="dark-logo" alt="VYRA VR">
+                <img src="/img/LogoLight.png" class="light-logo" alt="VYRA VR">
             </a>
 
             <ul class="nav-links">
-
-                <li><a href="../index.html">Home</a></li>
-
+                <li><a href="/index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-
                 <li class="dropdown">
-
-                    <a href="#">Discover ▾</a>
-
+                    <a href="#" class="active">Discover ▾</a>
                     <ul class="dropdown-menu">
                         <li><a href="headsets.html">VR Headsets</a></li>
                         <li><a href="movies.html">VR Movies</a></li>
                         <li><a href="games.html" class="active">VR Games</a></li>
                     </ul>
-
                 </li>
-
                 <li><a href="faq.html">FAQ</a></li>
-
                 <li><a href="contact.html">Contact</a></li>
-
             </ul>
 
             <div class="nav-right">
-
-                <a href="Login.html" class="login-btn">Log In</a>
-
+                <a href="login.html" class="login-btn">Log In</a>
                 <button id="themeButton">☀︎</button>
-
             </div>
 
+            <button class="menu-icon" id="menuButton">☰</button>
         </nav>
 
     </header>
@@ -85,7 +69,7 @@
                     and experience gaming like never before.
                 </p>
 
-                <a href="#game-collection" class="games-hero-button">
+                <a href="#game-collection" class="games-hero-button btn-border">
                     Explore Games
                 </a>
 
@@ -116,10 +100,7 @@
 
             <div class="filter-container">
 
-                <input
-                    type="text"
-                    id="searchInput"
-                    placeholder="Search for a VR game...">
+                <input type="text" id="searchInput" placeholder="Search for a VR game...">
 
                 <button type="button" id="filterToggle" class="filter-toggle">
 
@@ -243,11 +224,7 @@
 
                             <label for="maxPrice">Maximum Price (€)</label>
 
-                            <input
-                                type="number"
-                                id="maxPrice"
-                                placeholder="Enter maximum price"
-                                min="0">
+                            <input type="number" id="maxPrice" placeholder="Enter maximum price" min="0">
 
                         </div>
 
@@ -283,13 +260,8 @@
 
                 <!-- BEAT SABER -->
 
-                <article class="game-card"
-                    data-name="Beat Saber"
-                    data-genre="Rhythm"
-                    data-platform="Standalone"
-                    data-price="29.99"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="game-card" data-name="Beat Saber" data-genre="Rhythm" data-platform="Standalone"
+                    data-price="29.99" data-sale="false" data-stock="in">
 
                     <span class="game-badge">POPULAR</span>
 
@@ -314,13 +286,8 @@
 
                 <!-- SUPERHOT VR -->
 
-                <article class="game-card"
-                    data-name="SUPERHOT VR"
-                    data-genre="Action"
-                    data-platform="PC VR"
-                    data-price="19.99"
-                    data-sale="true"
-                    data-stock="in">
+                <article class="game-card" data-name="SUPERHOT VR" data-genre="Action" data-platform="PC VR"
+                    data-price="19.99" data-sale="true" data-stock="in">
 
                     <span class="game-badge sale-badge">ON SALE</span>
 
@@ -347,13 +314,8 @@
 
                 <!-- JOB SIMULATOR -->
 
-                <article class="game-card"
-                    data-name="Job Simulator"
-                    data-genre="Simulation"
-                    data-platform="Standalone"
-                    data-price="19.99"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="game-card" data-name="Job Simulator" data-genre="Simulation" data-platform="Standalone"
+                    data-price="19.99" data-sale="false" data-stock="in">
 
                     <img src="../img/game3.jfif" alt="Job Simulator">
 
@@ -376,13 +338,8 @@
 
                 <!-- WALKING DEAD -->
 
-                <article class="game-card"
-                    data-name="The Walking Dead Saints and Sinners"
-                    data-genre="Horror"
-                    data-platform="PlayStation VR2"
-                    data-price="39.99"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="game-card" data-name="The Walking Dead Saints and Sinners" data-genre="Horror"
+                    data-platform="PlayStation VR2" data-price="39.99" data-sale="false" data-stock="in">
 
                     <span class="game-badge">ADVENTURE</span>
 
@@ -407,13 +364,8 @@
 
                 <!-- AMONG US VR -->
 
-                <article class="game-card"
-                    data-name="Among Us VR"
-                    data-genre="Action"
-                    data-platform="Standalone"
-                    data-price="9.99"
-                    data-sale="true"
-                    data-stock="in">
+                <article class="game-card" data-name="Among Us VR" data-genre="Action" data-platform="Standalone"
+                    data-price="9.99" data-sale="true" data-stock="in">
 
                     <span class="game-badge sale-badge">ON SALE</span>
 
@@ -440,15 +392,10 @@
 
                 <!-- ARIZONA SUNSHINE 2 -->
 
-                <article class="game-card"
-                    data-name="Arizona Sunshine 2"
-                    data-genre="Adventure"
-                    data-platform="PC VR"
-                    data-price="49.99"
-                    data-sale="false"
-                    data-stock="in">
+                <article class="game-card" data-name="Arizona Sunshine 2" data-genre="Adventure" data-platform="PC VR"
+                    data-price="49.99" data-sale="false" data-stock="in">
 
-                    <img src="../img/game6.jfif" alt="Sunshine 2" >
+                    <img src="../img/game6.jfif" alt="Sunshine 2">
 
                     <div class="game-info">
 
@@ -479,7 +426,7 @@
     </main>
 
 
-   <footer>
+    <footer>
 
         <a href="HTML/index.html" class="logo">
             <img src="../img/LogoDark.png" class="dark-logo" alt="VYRA VR">
@@ -495,9 +442,9 @@
     </footer>
 
 
-    <script src="../JS/script.js"></script>
+    <script src="/script.js"></script>
 
-    <script src="../JS/games.js"></script>
+    <script src="/JS/games.js"></script>
 
 </body>
 

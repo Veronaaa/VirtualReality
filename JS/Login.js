@@ -25,6 +25,7 @@ showPassword.addEventListener("click", function() {
 });
 
 
+
 /* LOGIN FORM */
 
 let loginForm = document.getElementById("loginForm");
@@ -34,9 +35,29 @@ loginForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
+    let email = document.getElementById("email").value.trim();
+    let password = document.getElementById("password").value;
+
+    // Email validation
+    let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    // Password validation
+    let passwordRegex = /^(?=.*[A-Z])(?=.*[0-9])[a-zA-Z0-9]{8,}$/;
+
+    if (!emailRegex.test(email)) {
+        loginMessage.textContent = "Please enter a valid email address.";
+        return;
+    }
+
+    if (!passwordRegex.test(password)) {
+        loginMessage.textContent = "Password must contain at least 8 characters, one uppercase letter and one number!";
+        return;
+    }
+
     loginMessage.textContent = "Login form submitted successfully!";
 
 });
+
 
 
 /* MOBILE NAVBAR */

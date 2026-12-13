@@ -1,6 +1,14 @@
 /* 
 /* DISCOVER HERO */
 
+body.light .btn-border {
+    border: 1px solid #66518a;
+}
+
+body.light .btn-border:hover {
+    border: 1px solid #a970ff;
+}
+
 .discover-hero {
     text-align: center;
     padding: 80px 8% 60px;

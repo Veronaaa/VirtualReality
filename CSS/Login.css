@@ -220,7 +220,7 @@
 }
 
 #loginMessage {
-    color: #b58aff;
+    color: red;
     font-size: 13px;
     margin-top: 15px;
 }
@@ -288,6 +288,22 @@ body.light .login-divider::after {
     }
 
     .login-options {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Navbar */
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navbar {
+        gap: 13px;
+    }
+
+    .navbar a {
         font-size: 11px;
     }
 }

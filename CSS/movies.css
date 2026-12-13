@@ -328,6 +328,20 @@ footer .copyright {
 
 /* LIGHT MODE */
 
+body.light .movie-category {
+    background: rgba(169, 112, 255) !important;
+    color: white !important;
+}
+
+
+body.light .btn-border {
+    border: 1px solid #66518a;
+}
+
+body.light .btn-border:hover {
+    border: 1px solid #a970ff;
+}
+
 body.light .discover-preview-text h2,
 body.light .movie-heading h2 {
     color: #171326;

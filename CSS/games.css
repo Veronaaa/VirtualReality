@@ -56,6 +56,7 @@
 }
 
 
+
 /* GAME COLLECTION */
 
 .game-collection {
@@ -334,6 +335,23 @@
 
 
 /* LIGHT MODE */
+
+body.light .game-badge {
+    background: #7040c5;
+    color: white;
+}
+
+body.light .sale-badge {
+    background: #b34b82;
+}
+
+body.light .btn-border {
+    border: 1px solid #66518a;
+}
+
+body.light .btn-border:hover {
+    border: 1px solid #a970ff;
+}
 
 body.light .games-hero {
     background: radial-gradient(

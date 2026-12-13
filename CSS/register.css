@@ -375,6 +375,18 @@ body.light .light-logo {
     transition: 0.3s;
 }
 
+.register-error {
+    color: #ff5c70;
+    font-size: 12px;
+    margin: -12px 0 12px;
+}
+
+.register-message {
+    color: #4caf80;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
 .register-input-group:focus-within {
     border-color: #9639ff;
 }
@@ -676,7 +688,7 @@ body.light .logo {
 }
 
 body.light .logo img {
-    width: 183px !important;
+    width: 150px !important;
     height: auto !important;
 }
 

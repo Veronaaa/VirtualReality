@@ -479,6 +479,14 @@
 
 /* Hero */
 
+body.light .btn-border {
+    border: 1px solid #66518a;
+}
+
+body.light .btn-border:hover {
+    border: 1px solid #a970ff;
+}
+
 body.light .headsets-hero {
     background: radial-gradient(circle, #e5d5ff, #f5f2fc 65%);
 }

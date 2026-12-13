@@ -59,6 +59,10 @@ body.light .light-logo {
     display: block !important;
 }
 
+body.light .menu-icon {
+    color: #000;
+}
+
 .nav-links {
     display: flex;
     align-items: center;
@@ -681,7 +685,7 @@ body.light .logo {
 }
 
 body.light .logo img {
-    width: 183px !important;
+    width: 150px !important;
     height: auto !important;
 }
 
