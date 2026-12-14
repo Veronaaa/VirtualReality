@@ -58,12 +58,13 @@ body.light .btn-border:hover {
 /* MOVIE CARDS */
 
 .movie-experience-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 23px;
 }
 
 .experience-card {
+    flex: 0 0 calc((100% - 69px) / 4);
     background: #191827;
     border: 1px solid #29263d;
     border-radius: 13px;
@@ -272,7 +273,11 @@ body.light .back-to-movies p {
 @media (max-width: 1000px) {
 
     .movie-experience-grid {
-        grid-template-columns: repeat(2, 1fr);
+        gap: 23px;
+    }
+
+    .experience-card {
+        flex-basis: calc((100% - 23px) / 2);
     }
 
     .experience-card img {
@@ -303,7 +308,11 @@ body.light .back-to-movies p {
     }
 
     .movie-experience-grid {
-        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .experience-card {
+        flex-basis: 100%;
     }
 
     .experience-card img {
